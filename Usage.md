@@ -15,3 +15,10 @@ Tag the post with `research-dataset`.
 Tag the post with `research-result`.
 ### Resource
 Tag the post with `research-resource`.
+## People
+### Teacher
+Tag the post with `people-teacher`.
+### Graduate
+Tag the post with `people-graduate`.
+### Student
+Tag the post with `people-student`.
