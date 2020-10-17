@@ -1,24 +1,20 @@
 # Post tagging
+We tag in Chinese with this theme.
 ## Article
-Tag the post with `article`.
+Tag the post with `文章`.
 ## Course
-Tag the post with `course`.
+Tag the post with `课程`.
 ## Research
-Tag the post with `research`.
+Tag the post with `研究`.
 ### Work
-Tag the post with `research-work`.
-### Essay(Paper)
-Tag the post with `research-essay`.
+**Also** tag the post with `作品`.
 ### Dataset
-Tag the post with `research-dataset`.
-### Result
-Tag the post with `research-result`.
-### Resource
-Tag the post with `research-resource`.
+**Also** Tag the post with `数据集`.
 ## People
-### Teacher
-Tag the post with `people-teacher`.
-### Graduate
-Tag the post with `people-graduate`.
-### Student
-Tag the post with `people-student`.
+Tag the post with `人员`.
+### Staff
+**Also** tag the post with `教职工`.
+### Alumni
+**Also** tag the post with `毕业生`.
+### Students
+**Also** tag the post with `学生`.
