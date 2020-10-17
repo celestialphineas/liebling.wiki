@@ -4,6 +4,14 @@ We tag in Chinese with this theme.
 Tag the post with `首页`.
 ## Article
 Tag the post with `文章`.
+### Music Group
+**Also** tag the post with `音乐组`.
+### Font Group
+**Also** tag the post with `字体组`.
+### Design Group
+**Also** tag the post with `设计组`.
+### English Posts
+**Also** tag the post with `英文文章`.
 ## Course
 Tag the post with `课程`.
 ## Research
