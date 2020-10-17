@@ -1,5 +1,7 @@
 # Post tagging
 We tag in Chinese with this theme.
+## Show post on the index page
+Tag the post with `首页`.
 ## Article
 Tag the post with `文章`.
 ## Course
